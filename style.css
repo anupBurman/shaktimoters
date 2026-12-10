@@ -1,0 +1,56 @@
+body {
+  /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px; */
+  font-family: sans-serif;
+}
+
+h1,
+h3 {
+  font-weight: bold;
+  font-family: emoji;
+}
+input.form-control{
+  border: 1px solid #212529;
+}
+
+
+
+a {
+  color: #667eea;
+}
+
+a:hover {
+  color: #5a6fd6;
+}
+
+/* =========/// ====== */
+.main-color {
+  color: #008080;
+}
+
+.main-bg {
+  /* background-color: #0b8260; */
+  background-color: #008080;
+}
+
+ul.simple-list li {
+  list-style-type: disclosure-closed;
+}
+
+form label {
+  font-weight: 700;
+  color: whitesmoke;
+}
+.navbar-brand .brand_name{
+  font-size: 1.8rem;
+  font-weight: 600;;
+  font-family: 'emoji';
+}
+
+/* ====  Mobile Styles (Applies to screens 567px wide and smaller) === */
+@media only screen and (max-width: 567px) {
+  .border-botom {
+    border-bottom: 1px solid gray;
+  }
+}

@@ -7,8 +7,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css" />
+
 </head>
 
 <body>
@@ -93,32 +95,36 @@
                         2 Years work experience in front-desk manager or receptionist
                     </li>
                     <li> Fresher's with good attitude are also welcome </li>
+                    <li> Ready to work in Raipur, Chhatisgarh </li>
                 </ul>
                 <h5 class="main-color">Qualifications and Skills</h5>
                 <ul class="simple-list">
-                    <li> 12th </li>
-                    <li> BA/BCA </li>
+                    <li> 12th (Minimum) </li>
+                    <li> BA/BCA or any equalent degree </li>
                     <li> Besic computer knowledge </li>
                 </ul>
             </div>
             <div class="col-lg-4 p-3 main-bg">
                 <h3 class="text-light"> Job Appication</h3>
                 <hr>
-                <form action="/action_page.php" method="post" enctype="multipart/form-data">
+
+                <!-- ==== form stat ==== -->
+                <form id="dataForm">
                     <div class="mb-3 mt-3">
-                        <label for="Name">Name:</label>
-                        <input type="text" class="form-control" id="fullName" placeholder="Enter Name" name="name">
+                        <label for="Name">Name  </label> *
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter Name" name="name" required >
                     </div>
                     <div class="mb-3 mt-3">
-                        <label for="email">Email:</label>
+                        <label for="email">Email</label> 
                         <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
                     </div>
                     <div class="mb-3 mt-3">
-                        <label for="mobile">Mobile:</label>
-                        <input type="text" class="form-control" id="mobile" placeholder="Enter Mobile" name="mobile">
+                        <label for="mobile">Mobile Number</label> *
+                        <input type="text" class="form-control" id="phone" placeholder="Enter Mobile Number"
+                            name="phone" required >
                     </div>
                     <div class="mb-3 mt-3">
-                        <label for="file">Upload Resume:</label>
+                        <label for="file">Upload Resume </label> (Optional)
                         <input type="file" accept=".pdf,  image/*" class="form-control" id="resume"
                             placeholder="Upload Resume" name="resume">
                     </div>
@@ -127,9 +133,14 @@
                             <input class="form-check-input" type="checkbox" name="remember"> Remember me
                         </label>
                     </div>
-                    <button type="submit" class="btn btn-dark form-control">Submit</button>
+                    <button type="submit" id="submitBtn" class="btn btn-dark form-control">Submit</button>
                 </form>
+                <!-- ==== form end ==== -->
+
             </div>
+            <h5 class="text-center  statusMsg my-2" id="statusMsg"></h5>
+            
+           
 
         </div>
 
@@ -155,6 +166,49 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        $(document).ready(function () {
+            const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec"; // Paste your Apps Script URL here
+
+            $("#dataForm").on("submit", function (e) {
+                e.preventDefault();
+
+                const $btn = $("#submitBtn");
+                const $status = $("#statusMsg");
+
+                $btn.prop("disabled", true).text("Submitting...");
+                $status.text("");
+
+                // Convert form inputs into a JSON object
+                const formData = {};
+                $(this).serializeArray().forEach(function (item) {
+                    formData[item.name] = item.value;
+                });
+
+                $.ajax({
+                    url: API_URL,
+                    method: "POST",
+                    contentType: "text/plain;charset=utf-8",
+                    data: JSON.stringify(formData),
+                    success: function () {
+                        $("#dataForm")[0].reset();
+                        $status.css("color", "#2E8B57").text("Your Form Submited Successfully, We Wiil Contact You Soon !! ")
+                        setTimeout(function () {
+                            $status.fadeOut(300)
+                            // location.reload();
+                        }, 5000); // 5000 milliseconds = 5 seconds
+                    },
+                    error: function () {
+                        $status.css("color", "red").text("Failed to save. Please try again.");
+                    },
+                    complete: function () {
+                        $btn.prop("disabled", false).text("Submit");
+                    }
+                });
+            });
+        });
+    </script>
 
 </body>
 

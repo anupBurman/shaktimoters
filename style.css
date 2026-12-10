@@ -47,6 +47,9 @@ form label {
   font-weight: 600;;
   font-family: 'emoji';
 }
+.statusMsg{
+  font-weight: bold;
+}
 
 /* ====  Mobile Styles (Applies to screens 567px wide and smaller) === */
 @media only screen and (max-width: 567px) {

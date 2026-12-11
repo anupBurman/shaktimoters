@@ -66,7 +66,7 @@
     <div class="container mt-3">
         <h1> CAREER </h1>
         <div class="row px-2">
-            <div class="col-lg-8 p-3 bg_l_teal text-dark" style="height: 500px; overflow-y: auto;">
+            <div class="col-lg-8 p-3 bg_l_teal text-dark" style="height: 570px; overflow-y: auto;">
                 <h3 class="main-color"> Job Detail </h3>
                 <hr>
                 <h5 class="main-color"> Description: </h5>
@@ -87,15 +87,6 @@
                         Support daily administrative and front-office activities.
                     </li>
                 </ul>
-
-                <!-- <p>Shreethemes Web provides equal employment opportunities to all qualified individuals without regard
-                    to race, color, religion, sex, gender identity, sexual orientation, pregnancy, age, national origin,
-                    physical or mental disability, military or veteran status, genetic information, or any other
-                    protected classification. Equal employment opportunity includes, but is not limited to, hiring,
-                    training, promotion, demotion, transfer, leaves of absence, and termination. Thynk Web takes
-                    allegations of discrimination, harassment, and retaliation seriously, and will promptly investigate
-                    when such behavior is reported.
-                </p> -->
                 <h5 class="main-color"> Requirements: </h5>
                 <ul>
                     <li>
@@ -104,12 +95,30 @@
                     <li> Fresher's with good attitude are also welcome </li>
                     <li> Ready to work in Raipur, Chhatisgarh </li>
                 </ul>
+                <h5 class="main-color"> Salary Range </h5>
+                <ul>
+                    <li>
+                        15000 - 23000
+                    </li>
+                </ul>
+                <h5 class="main-color"> Location & Job-Timimg </h5>
+                <ul>
+                    <li>
+                        Pachpedi Naka, Raipur, Chhatisgarh
+                    </li>
+                    <li>
+                        10.30 To 6.30 pm.
+                    </li>
+                </ul>
+
                 <h5 class="main-color">Qualifications and Skills</h5>
                 <ul class="simple-list">
                     <li> 12th (Minimum) </li>
                     <li> BA/BCA or any equalent degree </li>
                     <li> Besic computer knowledge </li>
                 </ul>
+
+
             </div>
             <div class="col-lg-4 p-3 main-bg">
                 <h3 class="text-light"> Job Appication</h3>
@@ -129,9 +138,9 @@
                     </div>
                     <div class="mb-3 mt-3">
                         <i class="fa fa-phone-square" aria-hidden="true"></i>
-                        <label for="mobile"> Mobile Number</label> *
-                        <input type="text" class="form-control" id="phone" placeholder="Enter Mobile Number"
-                            name="phone" required>
+                        <label for="mobile">Enetr Mobile Number</label> *
+                        <input type="text" maxlength="10" class="form-control" id="phone"
+                            placeholder="Enter Mobile Number" name="phone" required>
                     </div>
                     <div class="mb-3 mt-3">
                         <i class="fa fa-upload" aria-hidden="true"></i>
@@ -159,11 +168,6 @@
             <!-- Bottom Copyright Row -->
             <div class="row align-items-center">
                 <div class="col-lg-4">
-                    <div class="col-lg-4 text-center ">
-                        <p class="small text-secondary py-0"> <span id="visit-count"
-                                style="opacity: 0.4;">Loading...</span> </p>
-                    </div>
-
                 </div>
                 <div class="col-lg-4 text-center ">
                     <p class="small text-secondary py-2 border-botom "> &copy; 2026 Shakti Moters. All rights reserved.
@@ -172,7 +176,10 @@
                 </div>
 
                 <div class="col-lg-4 text-center ">
-                    <p class="small text-secondary py-2"> Made by Mangalam Infotech. </p>
+                    <p class="small text-secondary py-2"> Made by <span class="show_count"> Mangalam Infotech.</span>
+                        &nbsp;
+                        <span id="visit-count">Loading...</span>
+                    </p>
                 </div>
                 <!-- <div class="col-md-6 text-center ">
                     <span class="small text-secondary"> Made by Mangalam Infotech </span>
@@ -199,6 +206,11 @@
     <script>
         $(document).ready(function () {
             const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec"; // Paste your Apps Script URL here
+
+            $("#visit-count").hide();
+            $(".show_count").on("dblclick", function (event) {
+                $("#visit-count").show();
+            });
 
             $("#dataForm").on("submit", function (e) {
                 e.preventDefault();

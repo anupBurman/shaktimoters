@@ -28,6 +28,9 @@ a:hover {
   color: #5a6fd6;
 }
 /* =========/// ====== */
+.form-control{
+  padding: .675rem .75rem;
+}
 .main-color {
   color: #008080;
 }

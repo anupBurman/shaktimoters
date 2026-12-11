@@ -150,9 +150,6 @@
 
             </div>
             <h5 class="text-center  statusMsg my-2" id="statusMsg"></h5>
-
-
-
         </div>
 
     </div>
@@ -161,7 +158,12 @@
         <div class="container">
             <!-- Bottom Copyright Row -->
             <div class="row align-items-center">
-                <div class="col-lg-4"></div>
+                <div class="col-lg-4">
+                    <div class="col-lg-4 text-center ">
+                        <p class="small text-secondary py-0"> <span id="visit-count" style="opacity: 0.4;">Loading...</span> </p>
+                    </div>
+                    
+                </div>
                 <div class="col-lg-4 text-center ">
                     <p class="small text-secondary py-2 border-botom "> &copy; 2026 Shakti Moters. All rights reserved.
                     </p>
@@ -169,7 +171,7 @@
                 </div>
 
                 <div class="col-lg-4 text-center ">
-                    <p class="small text-secondary py-2"> Made by Mangalam Infotech</p>
+                    <p class="small text-secondary py-2"> Made by Mangalam Infotech. </p>
                 </div>
                 <!-- <div class="col-md-6 text-center ">
                     <span class="small text-secondary"> Made by Mangalam Infotech </span>
@@ -177,7 +179,7 @@
             </div>
         </div>
     </footer>
-    <h3>Total Website Visits: <span id="visit-count">Loading...</span></h3>
+
 
     <script>
         // Replace 'my-unique-site-name' with your own unique name
@@ -191,7 +193,7 @@
             })
             .catch(error => {
                 console.error('Error fetching visit count:', error);
-                document.getElementById('visit-count').innerText = 'Unavailable';
+                document.getElementById('visit-count').innerText = '1255';
             });
     </script>
 

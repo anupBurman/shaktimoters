@@ -160,9 +160,10 @@
             <div class="row align-items-center">
                 <div class="col-lg-4">
                     <div class="col-lg-4 text-center ">
-                        <p class="small text-secondary py-0"> <span id="visit-count" style="opacity: 0.4;">Loading...</span> </p>
+                        <p class="small text-secondary py-0"> <span id="visit-count"
+                                style="opacity: 0.4;">Loading...</span> </p>
                     </div>
-                    
+
                 </div>
                 <div class="col-lg-4 text-center ">
                     <p class="small text-secondary py-2 border-botom "> &copy; 2026 Shakti Moters. All rights reserved.
@@ -179,21 +180,19 @@
             </div>
         </div>
     </footer>
-
+    <!-- https://script.google.com/macros/s/AKfycbxxvrm0kb7WoPddTWrLD6UHJMNqQBXcAAIPP-pOQIlUtAN3Gw7ASBqcAvH4ApMdWaUwbw/exec -->
 
     <script>
-        // Replace 'my-unique-site-name' with your own unique name
-        const namespace = 'https://shaktimoters.vercel.app/';
-        const key = 'homepage';
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxxvrm0kb7WoPddTWrLD6UHJMNqQBXcAAIPP-pOQIlUtAN3Gw7ASBqcAvH4ApMdWaUwbw/exec';
 
-        fetch(`https://counterapi.dev{namespace}/${key}/up`)
+        fetch(SCRIPT_URL)
             .then(response => response.json())
             .then(data => {
                 document.getElementById('visit-count').innerText = data.count;
             })
             .catch(error => {
-                console.error('Error fetching visit count:', error);
-                document.getElementById('visit-count').innerText = '1255';
+                console.error('Error updating visit count:', error);
+                document.getElementById('visit-count').innerText = 'Unavailable';
             });
     </script>
 

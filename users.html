@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> Job Details - Shakti Motors Raipur </title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jobs in Raipur, jobs in Chhattisgarh, computer jobs in raipur, job application. ">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Author or ShaktiMoters">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo-dark-2.png" alt="company logo image" style="width: 70px;" />
+                <span class="brand_name">Shakti Motors</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+
+                <ul class="navbar-nav">
+                    <li class="nav-item dim">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link dim" href="#">Features</a>
+                    </li>
+                    <li class="nav-item dim">
+                        <a class="nav-link" href="#"> About-Us &nbsp; Director-desk &nbsp; Contact-Us &nbsp; Gallery
+                            &nbsp;
+                            Award & Achivements &nbsp; Our Team &nbsp; Pricing &nbsp; Products &nbsp; Current Projects
+                        </a>
+                    </li>
+
+                    <a class="nav-link " href="#">
+                        <li class="nav-item"><i class="fa fa-lock" aria-hidden="true"></i> Login
+                    </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-3">
+        <h1> CAREER </h1>
+        <div class="row px-2">
+            <div class="col-lg-8 p-3 bg_l_teal text-dark" style="height: 570px; overflow-y: auto;">
+                <h3 class="main-color pb-2 my-0" style="border-bottom: 1px solid gray;"> Applicants <span></span> </h3>
+                <p id="status">Loading...</p>
+                <table class="table table-striped" id="user-table" style="display: none;">
+                    <thead>
+                        <tr id="table-headers">
+                            <th scope="col">Sr. No.</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Phone No.</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+
+                    </tbody>
+                </table>
+
+
+
+
+            </div>
+            <div class="col-lg-4 p-3 main-bg">
+                <h3 class="text-light pb-2" style="border-bottom: 1px solid #414141;"> Job Appication</h3>
+
+
+                <!-- ==== form stat ==== -->
+                <form id="dataForm">
+                    <div class="mb-3 mt-3">
+                        <i class="fa fa-user" aria-hidden="true"></i> <label for="Name"> Name </label> *
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter Name" name="name"
+                            required>
+                    </div>
+                    <div class="mb-3 mt-3">
+                        <i class="fa fa-envelope" aria-hidden="true"></i>
+                        <label for="email"> Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+                    </div>
+                    <div class="mb-3 mt-3">
+                        <i class="fa fa-phone-square" aria-hidden="true"></i>
+                        <label for="mobile">Enter Mobile Number</label> *
+                        <input type="text" maxlength="10" class="form-control" id="phone"
+                            placeholder="Enter Mobile Number" name="phone" required>
+                    </div>
+                    <div class="mb-3 mt-3">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <label for="file"> Upload Resume </label> (Optional)
+                        <input type="file" accept=".pdf,  image/*" class="form-control" id="resume"
+                            placeholder="Upload Resume" name="resume">
+                    </div>
+                    <div class="form-check mb-3">
+                        <label class="form-check-label">
+                            <input class="form-check-input" type="checkbox" name="remember"> Remember me
+                        </label>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn btn-dark form-control">Submit</button>
+                </form>
+                <!-- ==== form end ==== -->
+
+            </div>
+            <h5 class="text-center  statusMsg my-2" id="statusMsg"></h5>
+        </div>
+
+    </div>
+    <!-- Bootstrap 5 Footer -->
+    <footer class="bg-dark text-light pt-2  mt-5">
+        <div class="container">
+            <!-- Bottom Copyright Row -->
+            <div class="row align-items-center">
+                <div class="col-lg-4">
+                </div>
+                <div class="col-lg-4 text-center ">
+                    <p class="small text-secondary py-2 border-botom "> &copy; 2026 Shakti Motors. All rights reserved.
+                    </p>
+                    <!-- <p class="small text-secondary "> Made by Mangalam Infotech</p> -->
+                </div>
+
+                <div class="col-lg-4 text-center ">
+                    <p class="small text-secondary py-2"> Made by <span class="show_count"> Mangalam Infotech.</span>
+                        &nbsp;
+                        <span id="visit-count">Loading...</span>
+                    </p>
+                </div>
+                <!-- <div class="col-md-6 text-center ">
+                    <span class="small text-secondary"> Made by Mangalam Infotech </span>
+                </div> -->
+            </div>
+        </div>
+    </footer>
+    <!-- https://script.google.com/macros/s/AKfycbxxvrm0kb7WoPddTWrLD6UHJMNqQBXcAAIPP-pOQIlUtAN3Gw7ASBqcAvH4ApMdWaUwbw/exec -->
+
+
+
+    <script>
+        $(document).ready(function () {
+            // const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec";
+            const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec";
+            
+
+
+            async function loadData() {
+                const status = document.getElementById('status');
+                const table = document.getElementById('user-table');
+                const tbody = document.getElementById('table-body');
+
+                try {
+                    const response = await fetch(API_URL);
+                    const users = await response.json();
+
+                    if (!users.length) {
+                        status.textContent = 'No records found.';
+                        return;
+                    }
+
+                    tbody.innerHTML = ''; // Clear existing rows
+                    users.forEach(user => {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `
+            <td>${user.name}</td>
+            <td>${user.email}</td>
+            <td>${user.mobile}</td>
+          `;
+                        tbody.appendChild(tr);
+                    });
+
+                    status.style.display = 'none';
+                    table.style.display = 'table';
+                } catch (err) {
+                    console.error(err);
+                    status.textContent = 'Error loading data.';
+                }
+            }
+
+            loadData();
+
+            // ============= fetch method end ===========
+
+            $("#dataForm").on("submit", function (e) {
+                e.preventDefault();
+
+                const $btn = $("#submitBtn");
+                const $status = $("#statusMsg");
+
+                $btn.prop("disabled", true).text("Submitting...");
+                $status.text("");
+
+                // Convert form inputs into a JSON object
+                const formData = {};
+                $(this).serializeArray().forEach(function (item) {
+                    formData[item.name] = item.value;
+                });
+
+                $.ajax({
+                    url: API_URL,
+                    method: "POST",
+                    contentType: "text/plain;charset=utf-8",
+                    data: JSON.stringify(formData),
+                    success: function () {
+                        $("#dataForm")[0].reset();
+                        $status.css("color", "#2E8B57").text("Your Form Submited Successfully, We Wiil Contact You Soon !! ")
+                        setTimeout(function () {
+                            $status.fadeOut(300)
+                            // location.reload();
+                        }, 5000); // 5000 milliseconds = 5 seconds
+                    },
+                    error: function () {
+                        $status.css("color", "red").text("Failed to save. Please try again.");
+                    },
+                    complete: function () {
+                        $btn.prop("disabled", false).text("Submit");
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

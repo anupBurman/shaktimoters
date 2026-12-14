@@ -57,6 +57,10 @@ form label {
 .statusMsg{
   font-weight: bold;
 }
+.loading-img{
+  position: absolute; margin-top: 12%; margin-left: 25%;
+}
+
 
 /* ====  Mobile Styles (Applies to screens 567px wide and smaller) === */
 @media only screen and (max-width: 567px) {
@@ -66,4 +70,10 @@ form label {
   .dim{
     display: none;
   }
+  .loading-img{
+   margin-top: 50%; 
+}
+.loading-img img{
+  width: 120px;
+}
 }

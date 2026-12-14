@@ -157,8 +157,6 @@
         $(document).ready(function () {
             // const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec";
             const API_URL = "https://script.google.com/macros/s/AKfycby50GL-47Y0IaRqi20oAtU8BSg6FpJQLwvoY8KOWLCV4m_dfpX0jfRkaTHknFkB0Hl9/exec";
-            
-
 
             async function loadData() {
                 const status = document.getElementById('status');
@@ -167,6 +165,7 @@
 
                 try {
                     const response = await fetch(API_URL);
+
                     const users = await response.json();
 
                     if (!users.length) {
@@ -175,12 +174,13 @@
                     }
 
                     tbody.innerHTML = ''; // Clear existing rows
-                    users.forEach(user => {
+                    users.forEach((user, index) => {
                         const tr = document.createElement('tr');
                         tr.innerHTML = `
+            <td>${index + 1}</td>
             <td>${user.name}</td>
             <td>${user.email}</td>
-            <td>${user.mobile}</td>
+            <td>${user.phone}</td>
           `;
                         tbody.appendChild(tr);
                     });

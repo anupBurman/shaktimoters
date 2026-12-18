@@ -2,63 +2,103 @@ body {
   /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   padding: 20px; */
-  font-family: sans-serif;
+  font-family: ui-monospace;
 }
+
 h1,
-h3{
+h3 {
   font-weight: bold;
   font-family: Georgia, serif;
 }
-h5{
-  font-family:  Georgia, serif;
+
+h5 {
+  font-family: Georgia, serif;
   font-weight: 600;
 }
-.bg_dark{
+
+.text_bold {
+  font-weight: bold;
+}
+
+.bg_dark {
   background-color: rgb(53 40 55);
 }
-.bg_l_teal{
-  background-color: rgb(232 250 246);
+
+.card-box .card {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
 }
-input.form-control{
+
+.bg_l_teal {
+  /* background-color: rgb(232 250 246); */
+  background-color: rgb(250 232 232);
+}
+
+input.form-control {
   border: 1px solid #212529;
 }
+
 a {
   color: #667eea;
 }
+
 a:hover {
   color: #5a6fd6;
 }
+
 /* =========/// ====== */
-.form-control{
+.form-control {
   padding: .675rem .75rem;
 }
+
 .main-color {
-  color: #008080;
+  /* color: #008080; */
+  color: #800000;
 }
+
 .main-bg {
-  /* background-color: #0b8260; */
-  background-color: #008080;
+  /* background-color: #008080; */
+  background-color: #5b03037d;
 }
+
 ul.simple-list li {
   list-style-type: disclosure-closed;
 }
-.dim{
+
+.dim {
   opacity: 0;
 }
+.container h1 span{
+  opacity: 0.7;font-size: 1.7rem
+}
+
 form label {
   font-weight: 700;
   color: whitesmoke;
 }
-.navbar-brand .brand_name{
+
+.navbar-brand .brand_name {
   font-size: 1.8rem;
-  font-weight: 600;;
+  font-weight: 600;
+  ;
   font-family: 'emoji';
 }
-.statusMsg{
+.navbar-brand img{
+  width: 50px;
+}
+
+.statusMsg {
   font-weight: bold;
 }
-.loading-img{
-  position: absolute; margin-top: 12%; margin-left: 25%;
+
+.loading-img {
+  position: absolute;
+  margin-top: 12%;
+  margin-left: 25%;
+}
+footer{
+  position: fixed ;
+  width: 100%;
+  top: 87%;
 }
 
 
@@ -67,13 +107,16 @@ form label {
   .border-botom {
     border-bottom: 1px solid gray;
   }
-  .dim{
+
+  .dim {
     display: none;
   }
-  .loading-img{
-   margin-top: 50%; 
-}
-.loading-img img{
-  width: 120px;
-}
+
+  .loading-img {
+    margin-top: 50%;
+  }
+
+  .loading-img img {
+    width: 120px;
+  }
 }
